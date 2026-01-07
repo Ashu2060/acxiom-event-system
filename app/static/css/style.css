@@ -1,0 +1,18 @@
+/* Minimal overrides - rely on Bootstrap 5 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.transition-hover {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.transition-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+
+/* Auth card styling */
+.card-header {
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
